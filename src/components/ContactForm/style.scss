@@ -1,0 +1,118 @@
+.contact-form{
+  width: 558px;
+  margin-top: 60px;
+  label{
+    font-size: 18px;
+    line-height: 23px;
+    letter-spacing: -0.25px;
+    display: inline-block;
+    font-family: SpaceGroteskRegular;
+    position: relative;
+    margin-bottom: 4px;
+    transition: color 1s;
+    &:after{
+      content:"*";
+      position: absolute;
+      top: 1px;
+      right: -10px;
+      transition: color 1s;
+    }
+  }
+  input, textarea{
+    width: calc(100% - 32px);
+    font-size: 18px;
+    line-height: 23px;
+    letter-spacing: -0.25px;
+    font-family: SpaceGroteskLight;
+    padding: 16px;
+    border: none;
+    outline: none;
+    border-radius: 0;
+    margin-bottom: 24px;
+    transition: color, background 1s;
+  }
+  textarea{
+    height: 240px;
+    resize: none;
+  }
+  .contact-form__initials{
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.btn-submit{
+  font-size: 18px;
+  line-height: 23px;
+  letter-spacing: -0.25px;
+  padding: 16px 60px;
+  font-family: SpaceGroteskLight;
+  border: none;
+  transition: color, background 1s;
+}
+.errors-labels{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.error-message{
+  font-size: 14px;
+  transition: color 1s;
+}
+html[data-theme = "light"]{
+  .contact-form{
+    label{
+      color: #000201;
+      &:after{
+        color: #F73232;
+      }
+    }
+    input, textarea{
+      color: #000201;
+      background: #F1ECE6;
+      &::-webkit-input-placeholder {
+        color: #9D9690;
+        transition: color 1s;
+      }
+      &:focus{
+        outline: 1px solid #D3902A;
+        transition: outline 0.3s;
+      }
+    }
+  }
+  .btn-submit{
+    color: #F8F4F0;
+    background: #000201;
+  }
+  .error-message{
+    color: #F73232;
+  }
+}
+html[data-theme = "dark"]{
+  .contact-form{
+    label{
+      color: #FFFCF5;
+      &:after{
+        color: #F73232;
+      }
+    }
+    input, textarea{
+      color: #FFFCF5;
+      background: #151413;
+      &::-webkit-input-placeholder {
+        color: #9D9690;
+        transition: color 1s;
+      }
+      &:focus{
+        outline: 1px solid #D3902A;
+        transition: color .3s;
+      }
+    }
+  }
+  .btn-submit{
+    color: #000201;
+    background: #FFFCF5;
+  }
+  .error-message{
+    color: #F73232;
+  }
+}

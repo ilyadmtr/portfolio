@@ -1,0 +1,66 @@
+.carousel-item{
+  height: 358px;
+  min-width: 486px;
+  position: relative;
+  cursor: pointer;
+  img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .carousel-item__text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity .4s;
+    span{
+      font-family: 'SpaceGroteskMedium';
+      line-height: 31px;
+      letter-spacing: -0.25px;
+      color: #FFFFFF;
+      margin-left: 8px;
+    }
+  }
+}
+.carousel-item:before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  background-color:transparent;
+  transition: background-color 0.4s;
+}
+.carousel-item:hover:before{
+  background-color:rgba(0, 0, 0, .5);
+}
+.carousel-item:hover .carousel-item__text{
+  opacity: 1;
+  animation: 1.2s ease-in-out 0s normal none running trambling-animation;
+}
+
+.carousel-item:not(:last-child){
+  margin-right: 12px;
+}
+@keyframes trambling-animation {
+  0%, 50%, 100% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  10%, 30% {
+    transform: translate(-50%, -50%) rotate(-10deg);
+  }
+  20%, 40% {
+    transform: translate(-50%, -50%) rotate(10deg);
+  }
+}

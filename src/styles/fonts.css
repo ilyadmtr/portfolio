@@ -1,0 +1,29 @@
+@font-face {
+    font-family: "ArchivoRegular";
+    src: local("Archivo-Regular"),
+    url("../assets/fonts/Archivo/Archivo-Regular.ttf") format("truetype");
+    font-weight: bold;
+}
+@font-face {
+    font-family: "ArchivoBlack";
+    src: local("Archivo-Black"),
+    url("../assets/fonts/Archivo/Archivo-Black.ttf") format("truetype");
+    font-weight: bold;
+}
+@font-face {
+    font-family: "SpaceGroteskRegular";
+    src: local("SpaceGrotesk-Regular"),
+    url("../assets/fonts/Space_Grotesk/SpaceGrotesk-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+@font-face {
+    font-family: "SpaceGroteskMedium";
+    src: local("SpaceGrotesk-Medium"),
+    url("../assets/fonts/Space_Grotesk/SpaceGrotesk-Medium.ttf") format("truetype");
+    font-weight: bold;
+}
+@font-face {
+    font-family: "SpaceGroteskLight";
+    src: local("SpaceGrotesk-Light"),
+    url("../assets/fonts/Space_Grotesk/SpaceGrotesk-Light.ttf") format("truetype");
+}
